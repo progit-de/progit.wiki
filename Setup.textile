@@ -18,6 +18,6 @@ sudo apt-get install texlive-latex-recommended
 </code>
 </pre>
 
-h1. Mac OS/X
+h1. Mac OS X
 
-h1. Window
+h1. Windows
