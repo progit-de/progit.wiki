@@ -1,1 +1,5 @@
 Welcome to the progit wiki!
+
+[[Setup]]
+
+[[Known Issues]]
