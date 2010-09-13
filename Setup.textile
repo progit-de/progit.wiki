@@ -1,5 +1,7 @@
 h1. Linux
+
 h2. Ubuntu
+
 Install the needed dependencies (mainly pandoc and xetex):
 
 <pre>
