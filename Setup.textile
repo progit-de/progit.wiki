@@ -17,3 +17,7 @@ However, as of Ubuntu 10.04, texlive-xetex seems incomplete ('xkeyval.sty' file 
 sudo apt-get install texlive-latex-recommended
 </code>
 </pre>
+
+h1. Mac OS/X
+
+h1. Window
