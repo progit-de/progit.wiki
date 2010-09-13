@@ -4,13 +4,14 @@ Install the needed dependencies (mainly pandoc and xetex):
 
 <pre>
 <code>
-  sudo apt-get install pandoc texlive-xetex
+sudo apt-get install pandoc texlive-xetex
 </code>
 </pre>
 
 However, as of Ubuntu 10.04, texlive-xetex seems incomplete ('xkeyval.sty' file is missing). To fix this:
+
 <pre>
 <code>
-    sudo apt-get install texlive-latex-recommended
+sudo apt-get install texlive-latex-recommended
 </code>
 </pre>
