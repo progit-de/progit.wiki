@@ -18,6 +18,17 @@ sudo apt-get install texlive-latex-recommended
 </code>
 </pre>
 
+h2. Fedora
+
+For Fedora 14 use the same packages as in the above ubuntu description:
+
+<pre>
+<code>
+su -c 'yum install pandoc texlive-xetex'
+</code>
+</pre>
+
+
 h1. Mac OS X
 
 h1. Windows
