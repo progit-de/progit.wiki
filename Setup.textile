@@ -14,7 +14,7 @@ However, as of Ubuntu 10.04, texlive-xetex seems incomplete ('xkeyval.sty' file 
 
 <pre>
 <code>
-sudo apt-get install texlive-latex-recommended
+sudo apt-get install texlive-latex-recommended同一天他v
 </code>
 </pre>
 
