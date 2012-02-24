@@ -1,4 +1,4 @@
-Welcome to the progit wiki !
+Welcome to the progit wiki!
 
 [[Setup]]
 
