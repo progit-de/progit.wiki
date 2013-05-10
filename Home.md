@@ -215,11 +215,11 @@ Wenn Du an dem Projekt mitarbeiten willst, dann erstelle dazu einfach ein Issue 
 </tr>
 <tr>
 <td>7</td>
-<td>-</td>
+<td>fernsehkind</td>
 </tr>
 <tr>
 <td>7.1</td>
-<td>-</td>
+<td>fernsehkind</td>
 </tr>
 <tr>
 <td>7.2</td>
@@ -235,7 +235,7 @@ Wenn Du an dem Projekt mitarbeiten willst, dann erstelle dazu einfach ein Issue 
 </tr>
 <tr>
 <td>7.5</td>
-<td>-</td>
+<td>fernsehkind</td>
 </tr>
 <tr>
 <td>8</td>
