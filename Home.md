@@ -79,11 +79,11 @@ Wenn Du an dem Projekt mitarbeiten willst, dann erstelle dazu einfach ein Issue 
 </tr>
 <tr>
 <td>3</td>
-<td>fernsehkind</td>
+<td>-</td>
 </tr>
 <tr>
 <td>3.1</td>
-<td>fernsehkind</td>
+<td>-</td>
 </tr>
 <tr>
 <td>3.2</td>
