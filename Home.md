@@ -195,7 +195,7 @@ Im [[Glossar]] findest Du eine Tabelle mit Übersetzungen für verschiedene Begr
 </tr>
 <tr>
 <td>6.3</td>
-<td>fernsehkind</td>
+<td>-</td>
 </tr>
 <tr>
 <td>6.4</td>
