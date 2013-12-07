@@ -199,11 +199,11 @@ Im [[Glossar]] findest Du eine Tabelle mit Übersetzungen für verschiedene Begr
 </tr>
 <tr>
 <td>6.4</td>
-<td>fernsehkind</td>
+<td>-</td>
 </tr>
 <tr>
 <td>6.5</td>
-<td>-</td>
+<td>Fernsehkind</td>
 </tr>
 <tr>
 <td>6.6</td>
