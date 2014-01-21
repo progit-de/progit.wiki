@@ -203,7 +203,7 @@ Im [[Glossar]] findest Du eine Tabelle mit Übersetzungen für verschiedene Begr
 </tr>
 <tr>
 <td>6.5</td>
-<td>Fernsehkind</td>
+<td>-</td>
 </tr>
 <tr>
 <td>6.6</td>
